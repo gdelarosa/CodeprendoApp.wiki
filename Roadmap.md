@@ -4,9 +4,8 @@ Welcome to the Codeprendo roadmap! Here is where I will be sharing upcoming feat
 * Edit timeline
 * Download or export as pdf
 
-## Goal List (to do)
+## Goal List
 * Set custom reminders
-* Add strikethrough or checkmark to completed tasks
 * Allow for notes 
 * Select all to delete
 
