@@ -1,4 +1,4 @@
-Welcome to the Codeprendo roadmap! Here is where I will be sharing upcoming features and or ideas for the app. If you have a request for the app please create an issue and tag it as "enhancement". 
+Welcome to the Codeprendo roadmap! Here is where I will be sharing upcoming features and or ideas for the app. If you have a request for the app please create an issue and tag it as "enhancement" or any other name you find relevant. 
 
 ## Timeline
 * Edit timeline
